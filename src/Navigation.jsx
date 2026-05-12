@@ -2,6 +2,7 @@ import { Route, Routes, useSearchParams } from 'react-router-dom';
 import { useDispatch } from 'react-redux';
 import MainPage from './main/MainPage';
 import CombinedReportPage from './reports/CombinedReportPage';
+import DashboardReportPage from './reports/DashboardReportPage';
 import PositionsReportPage from './reports/PositionsReportPage';
 import ServerPage from './settings/ServerPage';
 import UsersPage from './settings/UsersPage';
@@ -171,6 +172,7 @@ const Navigation = () => {
         </Route>
 
         <Route path="reports">
+          <Route path="dashboard" element={<DashboardReportPage />} />
           <Route path="combined" element={<CombinedReportPage />} />
           <Route path="chart" element={<ChartReportPage />} />
           <Route path="events" element={<EventReportPage />} />
